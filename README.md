@@ -162,6 +162,13 @@ The project is implemented using Streamlit with five main pages:
 
 The application integrates CNN-based defect classification, U-Net-based defect segmentation, Grad-CAM visualization, and SQLite-based inspection history.
 
+## Live Deployment
+
+The application is successfully deployed using Streamlit Community Cloud.
+
+**Live Application:**  
+https://ai-semiconductor-defect-inspection-mlsewzrsf3yy5obixx5wut.streamlit.app/
+
 ## Future Enhancements
 
 - Improve minority-class defect classification.
