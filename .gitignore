@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset Files
+Datasets/data/images/
+Datasets/data/masks/
+
+# Local Database
+inspection_history.db
+
+# Environment Secrets
+.env
+.streamlit/secrets.toml
